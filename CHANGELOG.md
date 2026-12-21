@@ -9,6 +9,13 @@ tags matching `v*` (`.github/workflows/release.yml`, `.github/workflows/docker-p
 
 ## [Unreleased]
 
+### Security
+
+- Go 1.27.0 → 1.27.5: fixes the standard-library vulnerabilities GO-2026-7052, GO-2026-7051,
+  GO-2026-7049 and GO-2026-7039 (`net/http`, `mime/multipart`) reported by govulncheck.
+- `golang.org/x/net` v0.64.0 (GO-2026-7051), `github.com/andybalholm/brotli` v1.2.7 (GO-2026-6888),
+  `github.com/klauspost/compress` v1.20.2 (GO-2026-6865).
+
 ## [2.3.1] - 2026-09-24
 
 ### Fixed

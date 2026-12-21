@@ -19,7 +19,7 @@ here. Read this before changing code. Keep it current (see CONTRIBUTING.md).
 
 ## 2. Technology stack
 
-- **Language(s) & version:** Go — module `github.com/fulgerX2007/clickhouse-schemaflow-visualizer` (`go.mod:1`), toolchain directive `go 1.27.0` (`go.mod:3`). CI pins `go-version: '1.27'` (`.github/workflows/release.yml`), the Docker builder is `golang:1.27-alpine` (`Dockerfile`). Frontend is vanilla HTML/CSS/JS with **no build step and no package manifest** the app uses (`static/`).
+- **Language(s) & version:** Go — module `github.com/fulgerX2007/clickhouse-schemaflow-visualizer` (`go.mod:1`), toolchain directive `go 1.27.5` (`go.mod:3`). CI pins `go-version: '1.27'` (`.github/workflows/release.yml`), the Docker builder is `golang:1.27-alpine` (`Dockerfile`). Frontend is vanilla HTML/CSS/JS with **no build step and no package manifest** the app uses (`static/`).
 - **Frameworks / key libraries:** Direct requires in `go.mod`:
   - `github.com/gin-gonic/gin v1.10.0` — HTTP router and JSON responses (`main.go:52`, `api/handlers.go`).
   - `github.com/ClickHouse/clickhouse-go/v2 v2.34.0` — native-protocol client (`models/clickhouse.go` `NewClickHouseClient`).
