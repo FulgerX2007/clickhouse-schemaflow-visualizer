@@ -10,7 +10,7 @@ not document a rule, this guide says `TODO:` instead of inventing one.
 
 ## Getting set up
 
-Prerequisites: Go 1.27 or newer (`go.mod` declares `go 1.27.0`; `README.md` states
+Prerequisites: Go 1.27 or newer (`go.mod` declares `go 1.27.5`; `README.md` states
 "Go 1.27+"), and a reachable ClickHouse instance. Docker + Docker Compose are needed
 only for the container workflows below.
 
